@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "openfda-drug-shortages-ndc-approvals-api",
+  "title": "OpenFDA Drug Shortages & NDC Approvals API",
+  "description": "Fast zero-proxy OpenFDA API: extract live US FDA drug shortages, Drugs@FDA NDA/ANDA approvals, NDC codes, dosage forms & onlyNew alerts at $5/1k.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

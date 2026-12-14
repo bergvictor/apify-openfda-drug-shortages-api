@@ -1,0 +1,52 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "OpenFDA Drug Shortages & NDC Approvals",
+      "transformation": {
+        "fields": [
+          "datasetType",
+          "status",
+          "genericName",
+          "brandName",
+          "companyName",
+          "dosageForm",
+          "presentation",
+          "availability",
+          "shortageReason",
+          "therapeuticCategory",
+          "updateDate",
+          "applicationNumber",
+          "submissionType",
+          "submissionStatusDate",
+          "packageNdc",
+          "contactInfo",
+          "sourceUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "datasetType": { "label": "Dataset", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "genericName": { "label": "Generic Name", "format": "text" },
+          "brandName": { "label": "Brand Name", "format": "text" },
+          "companyName": { "label": "Company", "format": "text" },
+          "dosageForm": { "label": "Dosage Form", "format": "text" },
+          "presentation": { "label": "Presentation", "format": "text" },
+          "availability": { "label": "Availability", "format": "text" },
+          "shortageReason": { "label": "Shortage Reason", "format": "text" },
+          "therapeuticCategory": { "label": "Category", "format": "array" },
+          "updateDate": { "label": "Updated", "format": "text" },
+          "applicationNumber": { "label": "App #", "format": "text" },
+          "submissionType": { "label": "Sub Type", "format": "text" },
+          "submissionStatusDate": { "label": "Sub Date", "format": "text" },
+          "packageNdc": { "label": "Package NDC", "format": "text" },
+          "contactInfo": { "label": "Contact", "format": "text" },
+          "sourceUrl": { "label": "Source", "format": "link" }
+        }
+      }
+    }
+  }
+}

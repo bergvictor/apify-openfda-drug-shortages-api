@@ -1,0 +1,72 @@
+{
+  "title": "OpenFDA Drug Shortages & NDC Approvals API Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "dataset": {
+      "title": "OpenFDA Dataset",
+      "type": "string",
+      "description": "Query active/resolved US FDA Drug Shortages, Drugs@FDA NDA/ANDA/BLA approvals, or both in a single run.",
+      "enum": [
+        "shortages",
+        "approvals",
+        "both"
+      ],
+      "enumTitles": [
+        "FDA Drug Shortages (drug/shortages.json)",
+        "Drugs@FDA NDA/ANDA Approvals (drug/drugsfda.json)",
+        "Both Shortages & Approvals"
+      ],
+      "editor": "select",
+      "prefill": "shortages",
+      "default": "shortages"
+    },
+    "query": {
+      "title": "Drug, Ingredient, Category, or Manufacturer (Optional)",
+      "type": "string",
+      "description": "Optional search term for generic/brand drug name, active ingredient, therapeutic category, or manufacturer (e.g. 'semaglutide', 'amphetamine', 'insulin', 'lidocaine', 'Pfizer'). Leave empty for the latest records.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "status": {
+      "title": "Shortage Status Filter",
+      "type": "string",
+      "description": "Filter FDA Drug Shortages by status (applies when dataset is 'shortages' or 'both').",
+      "enum": [
+        "all",
+        "Current",
+        "Resolved",
+        "To Be Discontinued",
+        "Discontinued"
+      ],
+      "editor": "select",
+      "prefill": "all",
+      "default": "all"
+    },
+    "dosageForm": {
+      "title": "Dosage Form (Optional)",
+      "type": "string",
+      "description": "Optional dosage form filter (e.g. 'Injection', 'Tablet', 'Capsule', 'Solution'). Automatically matches both 'Injection' and 'Injectable' on Drugs@FDA.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "onlyNew": {
+      "title": "Only New Records (Cross-Run Deduplication)",
+      "type": "boolean",
+      "description": "Persist seen record keys in an Apify named Key-Value Store (seen_fda_drug_keys) so daily pharma/hospital Slack or n8n alerts only emit new shortages, status changes, or approvals.",
+      "prefill": false,
+      "default": false
+    },
+    "maxRecords": {
+      "title": "Max Records",
+      "type": "integer",
+      "description": "Maximum number of normalized FDA drug records to extract (1 to 1000).",
+      "minimum": 1,
+      "maximum": 1000,
+      "prefill": 50,
+      "default": 50
+    }
+  }
+}

@@ -4,6 +4,8 @@ Fast, zero-proxy **US OpenFDA Drug Shortages & Drugs@FDA Approvals API** — ext
 
 Built for **hospital pharmacies, pharma supply-chain desks, biotech/equity analysts, healthcare procurement teams, and n8n / MCP AI workflows** that need real-time FDA shortage and approval intelligence without paying `$400-$2,000/mo` for legacy pharma databases.
 
+Try a free live browser lookup (no signup) at **[vimplement-tools.pages.dev/fda-drug-shortages/](https://vimplement-tools.pages.dev/fda-drug-shortages/)**, then automate daily hospital pharmacy alerts, NDC shortage tracking, or Drugs@FDA approval feeds here.
+
 ---
 
 ## Why Use This API vs Enterprise Pharma Intelligence Platforms
@@ -92,7 +94,7 @@ for rec in client.dataset(run["defaultDatasetId"]).iterate_items():
     print(f"{rec['updateDate']} | {rec['status']} | {rec['genericName']} ({rec['companyName']}) NDC={rec['packageNdc']}")
 ```
 
-## Quickstart: n8n & MCP (Claude Desktop, Cursor, Windsurf)
+## Quickstart: n8n & MCP (Claude Desktop, Cursor, VS Code, Windsurf)
 
 Connect directly to AI agents via Apify's hosted MCP Server:
 
@@ -107,9 +109,13 @@ https://mcp.apify.com/?actors=vimplement/openfda-drug-shortages-ndc-approvals-ap
 
 ---
 
-## Free Tools, n8n Templates & Done-For-You Automation
+## Official Global MCP Registry & Interactive Setup Hubs
 
-- **[16 Free Live Browser Tools](https://vimplement-tools.pages.dev)** — instant no-signup lookups & checkers right in your browser.
-- **[17 Free n8n Workflows](https://github.com/bergvictor/vimplement-mcp-toolkit)** — ready-to-import n8n JSON templates & MCP configs for healthcare, compliance, finance, and monitoring.
-- **[19+ Zero-Proxy Apify APIs](https://apify.com/vimplement)** — US Federal Register Rules (`$5/1k`), ClinicalTrials.gov (`$4/1k`), OpenFDA Adverse Events & Recalls (`$4/1k`), SEC Form 13F/4/D, USASpending (`$5/1k`), SAM.gov (`$5/1k`), and more.
-- **Need a custom FDA shortage monitor or pharma supply-chain alert wired into Slack, ERP, or n8n?** Book a **[$299 flat 48h setup](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation)** — live in 48 hours, fixed price, no retainers.
+Connect this Actor alongside all **21 Zero-Proxy Apify APIs** in seconds:
+
+- **Official Global MCP Registry (`v1.21.0`):** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
+- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
+- **20 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates for healthcare, compliance, finance, and monitoring (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
+- **19 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — instant no-signup lookups & checkers right in your browser, including our [Free FDA Drug Shortages Live Checker](https://vimplement-tools.pages.dev/fda-drug-shortages/).
+- **21 Zero-Proxy Apify APIs:** [apify.com/vimplement](https://apify.com/vimplement) — US Federal Register Rules (`$5/1k`), ClinicalTrials.gov (`$4/1k`), OpenFDA Adverse Events & Recalls (`$4/1k`), SEC Form 8-K/13F/4/D, USASpending (`$5/1k`), SAM.gov (`$5/1k`), and more.
+- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom FDA shortage monitor or pharma supply-chain alert wired into Slack, ERP, or n8n](https://www.vimplement.com/en/book?need=weekly-workflow&service=aiAutomation) — live in 48 hours, fixed price, no retainers.
